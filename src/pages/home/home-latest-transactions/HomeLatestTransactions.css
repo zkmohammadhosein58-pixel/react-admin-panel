@@ -1,0 +1,67 @@
+.home-latest-transactions {
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px 12px inset,
+    rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+  padding: 1.9rem 1.7rem;
+  overflow-y: scroll;
+  grid-column: 2 / 4;
+    height: 420px;
+}
+
+.home-latest-transactions::-webkit-scrollbar {
+  background-color: #00000044;
+}
+.home-latest-transactions::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.347);
+}
+
+.home-latest-transactions-title {
+  font-size: 1.3rem;
+  margin-bottom: 1.6rem;
+  font-weight: bold;
+}
+
+.home-latest-transactions-body-titles {
+  display: grid;
+  grid-template-columns: 2.5fr 1.5fr 1.5fr .9fr;
+}
+
+.home-latest-transactions-body-title {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+@media only screen and (max-width: 1280px) {
+    .home-latest-transactions {
+      grid-column: 1 / 3;
+      grid-row: 4 / 5;
+  }
+}
+@media only screen and (max-width: 768px) {
+    .home-latest-transactions {
+      grid-row: 5 / 6;
+      grid-column: 1 / 2;
+      padding: 1.9rem 1rem;
+  }
+
+.home-latest-transactions-title {
+  font-size: 1rem;
+  margin-bottom: 1.8rem;
+  font-weight: bold;
+}
+
+.home-latest-transactions-body-titles {
+  display: grid;
+  grid-template-columns: 2.5fr 1.5fr 1.5fr .9fr;
+}
+
+.home-latest-transactions-body-title {
+  font-weight: bold;
+  font-size: .8rem;
+  margin-bottom: 1.2rem;
+}
+
+.home-latest-transactions-body-title-status {
+  padding-left: 1rem;
+}
+}

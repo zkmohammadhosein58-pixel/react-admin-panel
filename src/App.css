@@ -1,0 +1,14 @@
+html {
+  background: linear-gradient(13deg, #00294d 0%, #ad7dff 100%) no-repeat fixed center;
+}
+.page {
+  display: grid;
+  grid-template-columns: 0.6fr 4fr;
+  height: 100vh;
+  overflow: hidden;
+}
+
+button:active {
+  transform: scale(.9);
+  transition: transform .1s ease-out;
+}

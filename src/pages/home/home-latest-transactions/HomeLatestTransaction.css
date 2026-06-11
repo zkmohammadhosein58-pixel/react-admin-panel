@@ -1,0 +1,107 @@
+.home-latest-transactions-item {
+  display: grid;
+  grid-template-columns: 2.5fr 1.5fr 1.5fr 0.9fr;
+  align-items: center;
+  margin-bottom: 1.1rem;
+}
+
+.home-latest-transactions-item-customer {
+  display: flex;
+  flex-direction: row;
+}
+
+.home-latest-transactions-item-picture {
+  border-radius: 10rem;
+  width: 3rem;
+  height: 3rem;
+}
+
+.home-latest-transactions-item-title {
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+.home-latest-transactions-item-customer {
+  display: flex;
+  align-items: center;
+}
+
+.home-latest-transactions-item-status-rejected,
+.home-latest-transactions-item-status-approved {
+  width: 4rem;
+  text-align: center;
+}
+
+.home-latest-transactions-item-status-rejected {
+  color: red;
+}
+
+.home-latest-transactions-item-status-approved {
+  color: rgb(0, 255, 0);
+}
+
+@media only screen and (max-width: 768px) {
+  .home-latest-transactions-item {
+    margin-bottom: 1.3rem;
+  }
+
+  .home-latest-transactions-item-picture {
+    border-radius: 10rem;
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .home-latest-transactions-item-title {
+    font-weight: bold;
+    margin-left: 1rem;
+    font-size: 0.85rem;
+  }
+
+  .home-latest-transactions-item-status-rejected,
+  .home-latest-transactions-item-status-approved {
+    width: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+  }
+
+  .home-latest-transactions-item-date {
+    font-size: 0.9rem;
+  }
+  .home-latest-transactions-item-amount {
+    font-size: 0.9rem;
+  }
+}
+@media only screen and (max-width: 480px) {
+  .home-latest-transactions-item {
+    margin-bottom: 1.5rem;
+    grid-template-columns: 2.5fr 1.2fr 1.7fr 0.7fr;
+  }
+
+  .home-latest-transactions-item-picture {
+    border-radius: 10rem;
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .home-latest-transactions-item-title {
+    font-weight: bold;
+    margin-left: 0.9rem;
+    font-size: 0.7rem;
+    word-spacing: 100vw;
+  }
+
+  .home-latest-transactions-item-status-rejected,
+  .home-latest-transactions-item-status-approved {
+    width: 1rem;
+    text-align: center;
+    font-size: 0.7rem;
+  }
+
+  .home-latest-transactions-item-date {
+    font-size: 0.8rem;
+    word-spacing: 100vw;
+  }
+  .home-latest-transactions-item-amount {
+    font-size: 0.8rem;
+  }
+}

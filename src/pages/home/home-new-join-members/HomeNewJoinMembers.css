@@ -1,0 +1,47 @@
+.home-new-join-members {
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px 12px inset,
+    rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+  padding: 1.9rem 1.7rem;
+  overflow-y: scroll;
+  height: 420px;
+}
+.home-new-join-members::-webkit-scrollbar {
+  background-color: #00000044;
+}
+.home-new-join-members::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.347);
+}
+
+.home-new-join-members-title {
+  font-size: 1.3rem;
+  margin-bottom: 1.4rem;
+  font-weight: bold;
+}
+
+@media only screen and (max-width: 1280px) {
+  .home-new-join-members {
+    grid-column: 1 / 2;
+    grid-row: 1 / 4;
+    height: 100%;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .home-new-join-members {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+    width: 90%;
+    justify-self: center;
+      height: 500px;
+  }
+}
+@media only screen and (max-width: 480px) {
+  .home-new-join-members {
+    padding: 1.9rem 1rem;
+      height: 500px;
+  }
+  .home-new-join-members-title {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+}
+}

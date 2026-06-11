@@ -1,0 +1,51 @@
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem 2rem;
+  padding: 5rem 2rem 4rem;
+  overflow-y: scroll;
+}
+
+.product {
+  height: 350px;
+  background-color: rgba(255, 255, 255, 0.13);
+  border: grey 2px solid;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  box-shadow: 2px 2px 5px black, -2px -2px 5px black;
+}
+
+.product:hover {
+  transform: scale(0.95);
+box-shadow: 2px 2px 5px rgb(255, 255, 255), -2px -2px 5px rgb(255, 255, 255);
+}
+
+.products::-webkit-scrollbar {
+  background-color: #00000044;
+  height: 3rem;
+}
+.products::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.347);
+  height: 3rem;
+}
+
+@media only screen and (min-width: 1280px) {
+  .products {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media only screen and (max-width: 1280px) {
+  .products {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media only screen and (max-width: 768px) {
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media only screen and (max-width: 500px) {
+  .products {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "000000001",
+    "user": "Emily Walker",
+    "email": "emilywalker@gmail.com",
+    "status": "ACTIVE",
+    "transaction": 120.99
+  },
+  {
+    "id": "000000002",
+    "user": "Laura Oppong",
+    "email": "lauraoppong@gmail.com",
+    "status": "INACTIVE",
+    "transaction": 4000.0
+  },
+  {
+    "id": "000000003",
+    "user": "Alan Lindley",
+    "email": "alanlindley@gmail.com",
+    "status": "ACTIVE",
+    "transaction": 20.1
+  },
+  {
+    "id": "000000004",
+    "user": "Stephanie Garcia",
+    "email": "stephaniegarcia@gmail.com",
+    "status": "ACTIVE",
+    "transaction": 31000.5
+  },
+  {
+    "id": "000000005",
+    "user": "Kimberly King",
+    "email": "kimberlyking@gmail.com",
+    "status": "ACTIVE",
+    "transaction": 88.0
+  },
+  {
+    "id": "000000006",
+    "user": "Kimmy Colby",
+    "email": "kimmycolby@gmail.com",
+    "status": "INACTIVE",
+    "transaction": 1900.5
+  },
+  {
+    "id": "000000007",
+    "user": "Sam Barack",
+    "email": "sambarack@gmail.com",
+    "status": "INACTIVE",
+    "transaction": 443.1
+  },
+  {
+    "id": "000000008",
+    "user": "Roger Smith",
+    "email": "rogersmith@gmail.com",
+    "status": "ACTIVE",
+    "transaction": 38.0
+  }
+]

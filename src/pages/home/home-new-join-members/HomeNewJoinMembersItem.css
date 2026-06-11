@@ -1,0 +1,78 @@
+.home-new-join-members-item-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 7rem;
+}
+
+.home-new-join-members-item-display-btn {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: #00000044;
+  height: max-content;
+  padding: 0.5rem 0.5rem;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+
+.home-new-join-members-display-btn-text {
+  margin-left: 0.3rem;
+  font-size: 1rem;
+}
+
+.home-new-join-members-item-name {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.home-new-join-members-item-pic {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 10rem;
+  margin-right: 1rem;
+}
+
+.home-new-join-members-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.3rem;
+}
+
+.home-new-join-members-item-job {
+  color: rgb(188, 188, 188);
+}
+
+.home-new-join-members-item-all-info {
+  display: flex;
+  flex-direction: row;
+}
+
+@media only screen and (max-width: 480px) {
+.home-new-join-members-item-name {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  font-size: .85rem;
+}
+
+.home-new-join-members-item-pic {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 10rem;
+  margin-right: 1rem;
+}
+
+.home-new-join-members-item-job {
+  font-size: .75em;
+}
+
+.home-new-join-members-item {
+  margin-bottom: 1.8rem;
+}
+
+.home-new-join-members-display-btn-text {
+  font-size: 0.8rem;
+}
+}
